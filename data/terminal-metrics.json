@@ -1,9 +1,9 @@
 {
-  "current_streak": 0,
+  "current_streak": 1,
   "longest_streak": 1,
-  "active_days": 2,
+  "active_days": 3,
   "best_day": 4,
-  "average_active_day": 2.5,
+  "average_active_day": 2.3333333333333335,
   "months": {
     "2025-12": 0,
     "2026-01": 0,
@@ -16,6 +16,6 @@
     "2026-08": 0,
     "2026-09": 0,
     "2026-10": 4,
-    "2026-11": 0
+    "2026-11": 2
   }
 }
