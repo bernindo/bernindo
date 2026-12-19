@@ -36,15 +36,15 @@ Il tour anima due schermate del sito pubblico. Matrice ed equalizzatore sono dec
 
 <details><summary>Dati, attività e fonti</summary>
 
-Rilevazione: **2026-12-18**. Il calendario mostra i contributi pubblicamente visibili; non rappresenta automaticamente tutta l’attività privata.
+Rilevazione: **2026-12-19**. Il calendario mostra i contributi pubblicamente visibili; non rappresenta automaticamente tutta l’attività privata.
 
 Streak, giorni attivi, giorno migliore e media sono calcolati sugli ultimi 365 giorni. La streak attuale include ieri se oggi non ci sono ancora contributi. Il grafico mostra gli ultimi 12 mesi di calendario; il mese corrente è parziale. I valori zero restano zero.
 
-- 2026-12-01 · PushEvent · bernindo/conversational-portfolio-rebalancer
-- 2026-12-01 · PushEvent · bernindo/earnings-signal-lab
-- 2026-12-01 · PushEvent · bernindo/earnings-signal-lab
-- 2026-12-01 · PushEvent · bernindo/conversational-portfolio-rebalancer
-- 2026-12-01 · PushEvent · bernindo/conversational-portfolio-rebalancer
+- 2026-12-18 · PushEvent · bernindo/scuba-dive
+- 2026-12-18 · CreateEvent · bernindo/scuba-dive
+- 2026-12-18 · PullRequestEvent · bernindo/scuba-dive
+- 2026-12-18 · PullRequestEvent · bernindo/scuba-dive
+- 2026-12-18 · PullRequestEvent · bernindo/scuba-dive
 
 - **EdBrix Studios:** sito raggiungibile (HTTP 200).
 
