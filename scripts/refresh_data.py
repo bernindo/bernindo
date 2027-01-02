@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Refresh public data only. Never writes to GitHub or reads credentials."""
+"""Refresh public data, optionally authenticating GitHub API reads in Actions."""
 import json
+import os
 import re
 import urllib.request
 from datetime import datetime, timezone
@@ -12,7 +13,14 @@ USER = 'bernindo'
 
 
 def fetch(url):
-    request = urllib.request.Request(url, headers={'User-Agent': 'bernindo-local-profile-preview', 'Accept': 'application/vnd.github+json' if 'api.github.com' in url else 'text/html'})
+    request = urllib.request.Request(url, headers={'User-Agent': 'bernindo-local-profile-preview'})
+    if request.type == 'https' and request.host == 'api.github.com':
+        request.add_header('Accept', 'application/vnd.github+json')
+        token = os.environ.get('GITHUB_TOKEN')
+        if token:
+            request.add_unredirected_header('Authorization', f'Bearer {token}')
+    else:
+        request.add_header('Accept', 'text/html')
     with urllib.request.urlopen(request, timeout=20) as response:
         return response.read().decode('utf-8')
 
